@@ -2,13 +2,13 @@ Dans cette partie, nous allons vous présenter point par point l'ensemble des tr
 - Jeu de données des ghostbikes obtenus à l'aide d'une requête overpass (données qui seront utilisées en tant qu'accidents mortels dans le fichier des accidents de vélo),
 - Jeu de données des accidents de vélo provenant du site data.gouv.
 
-## Jeu de données des ghostbikes
+## III.1. Jeu de données des ghostbikes
 
 Pour donner du contexte à ce jeu de données, un ghostbike représente une stèle sous forme d'un vélo blanc en hommage aux victimes d'accidents de la route à vélo.
 
 Comme précédemment expliqué, ce jeu de données provient d'une requête overpass qui nous renvoie un fichier geojson comportant l'ensemble des données des ghostbikes. Afin de le traiter facilement, nous avons ciblé les données à conserver. Celles-ci correspondent aux coordonnées géographiques (longitudes, latitudes) et à la date de l'accident. Puis, nous avons enregistré le nouveau fichier filtré au format csv. Pour finir, nous avons ajouté une variable statut à ce jeu de données permettant d'identifier que l'accident a été mortel.
 
-## Jeu de données des accidents
+## III.2. Jeu de données des accidents
 
 Ce jeu de données publique est composé de l'ensemble des accidents de vélo recensé de 2005 à 2019 en France. Dans le cadre de notre analyse, nous avons commencé par filtrer les données selon le code INSEE de la commune de Grenoble, Bordeaux, Strasbourg et Annecy. En faisant cela, nous avons réduit le jeu de données afin d'améliorer les performances du traitement. Pour la commune de Grenoble, ce jeu de données est composé de 337 accidents entre 2005 et 2019. En analysant plus précisemment le jeu de données, celui-ci est composé de 39 variables ayant toutes des caractéristiques particulières. Quelques variables possèdent des valeurs manquantes. Aucun traitement ne sera réalisé sur ces données manquantes car ce sont des variables catégorielles et les données seront conservées car, au vue du peu de données que nous avons, chaque observation est très importante pour évaluer les accidents.
 Ensuite, nous avons remplacé le séparateur des décimales "," par des "." afin de rendre les données numériques traitables par la machine. Ce remplacement de valeurs a été réalisé sur les longitudes et les latitudes.
