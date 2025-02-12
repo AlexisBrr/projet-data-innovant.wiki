@@ -29,6 +29,3 @@ Pour compléter le nettoyage et la préparation des données, nous avons ajouté
 * https://www.ledauphine.com/societe/2022/03/26/isere-grenoble-un-hommage-aflorence-cycliste-decedee-il-y-a-un-an-a-l-angle-liberation-foch 
 
 Au terme de cette étape, nous avons obtenu un jeu de données sur les accidents enrichis avec des informations supplémentaires, intégrant notamment les données des ghost bikes. Pour la commune de Grenoble, nous avons donc 339 accidents avec l'ajout des ghostbikes.
-
-## III.3. Utiliser le fichier jupyter de nettoyage
-
